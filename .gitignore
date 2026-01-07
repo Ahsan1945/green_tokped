@@ -1,0 +1,18 @@
+# Environment folders
+env/
+venv/
+ENV/
+.env/
+
+
+# Chromedriver
+chromedriver
+chromedriver.exe
+chromedriver.exe
+chromedriver_mac
+chromedriver_linux64
+chromedriver_win32
+
+# Optional: if you store drivers in a folder
+drivers/
+chromedriver/
